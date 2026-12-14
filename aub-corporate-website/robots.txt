@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aubscientific.com/sitemap.xml
