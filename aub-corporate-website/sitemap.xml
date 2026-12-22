@@ -1,15 +1,53 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aubscientific.com/index.html</loc></url>
-<url><loc>https://aubscientific.com/about.html</loc></url>
-<url><loc>https://aubscientific.com/services.html</loc></url>
-<url><loc>https://aubscientific.com/research.html</loc></url>
-<url><loc>https://aubscientific.com/work.html</loc></url>
-<url><loc>https://aubscientific.com/academy.html</loc></url>
-<url><loc>https://aubscientific.com/team.html</loc></url>
-<url><loc>https://aubscientific.com/partnerships.html</loc></url>
-<url><loc>https://aubscientific.com/careers.html</loc></url>
-<url><loc>https://aubscientific.com/privacy.html</loc></url>
-<url><loc>https://aubscientific.com/terms.html</loc></url>
-<url><loc>https://aubscientific.com/contact.html</loc></url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/services.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/research.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/work.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/academy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/team.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/partnerships.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/careers.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/privacy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://aub-corporate-website.aubscientific.workers.dev/terms.html</loc>
+  </url>
+
 </urlset>
